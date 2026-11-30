@@ -1,7 +1,7 @@
 url: https://semantic-dev.devkraft.in/api/v1/health
-status: down
-code: 502
-responseTime: 723
-lastUpdated: 2026-11-30T04:00:48.158Z
+status: up
+code: 200
+responseTime: 8686
+lastUpdated: 2026-11-30T09:08:36.509Z
 startTime: 2026-11-03T09:40:46.556Z
 generator: Upptime <https://github.com/upptime/upptime>
